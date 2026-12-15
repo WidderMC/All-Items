@@ -1,6 +1,6 @@
 # All Items
 
-## Download (here)[https://modrinth.com/datapack/all-items-widder]
+## Download [here](https://modrinth.com/datapack/all-items-widder)
 
 **Collect every item in Minecraft, one random item at a time. Playable with friends!**
 
