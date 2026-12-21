@@ -1,3 +1,9 @@
+#Help
+scoreboard players enable @a all-items-info
+execute if score #running allitempool matches 1 as @a[scores={all-items-info=1..}] run tellraw @s [{"text":"Current item: ","color":"gold"},{"nbt":"args.item","storage":"all-item-pool:data","color":"white"}]
+execute unless score #running allitempool matches 1 as @a[scores={all-items-info=1..}] run tellraw @s {"text":"No challenge is running.","color":"red"}
+scoreboard players reset @a[scores={all-items-info=1..}] all-items-info
+
 #Stop via Trigger
 execute as @a[scores={stop-all-items=1..}] run function all-items:stop
 scoreboard players reset @a[scores={stop-all-items=1..}] stop-all-items
