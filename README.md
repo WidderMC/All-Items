@@ -23,6 +23,7 @@ No OP needed, everything works with `/trigger`.
 |---|---|
 | `/trigger enable-all-items` | Starts the challenge |
 | `/trigger stop-all-items` | Stops the challenge and removes the bossbar |
+| `/trigger all-items-info` | Displays information about the current item |
 
 
 <details>
