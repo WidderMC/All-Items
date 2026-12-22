@@ -1,0 +1,13 @@
+{
+    "name": "All-Items",
+    "id": "all-items",
+    "pack": {
+           "pack_format": 107,
+           "description": "A datapack/mod that allows you to collect every item in Minecraft! \n This version includes all items from Minecraft 26.2",
+           "min_format": 107,
+           "max_format": 108
+       },
+    "authors": [
+        "Widder"
+    ]
+}

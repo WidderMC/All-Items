@@ -1,0 +1,1 @@
+$execute as @a[gamemode=!spectator] if items entity @s weapon.* $(item) run return run function all-items:complete with storage all-item-pool:data args
